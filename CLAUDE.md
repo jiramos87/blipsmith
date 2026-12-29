@@ -45,6 +45,7 @@ An agent-playable lo-fi synthesizer. A C++ DSP core (bound to Python via pybind1
 - docs/idea.md: original concept exploration (superseded by the PRD where they disagree).
 - docs/prd/blipsmith-v1.md: v1 behavioral spec (DEFINED). The source of truth.
 - docs/design/synthesis-model.md: synthesis + control-surface model (signal chain, composition model, verb list, determinism rationale).
+- docs/design/sounds-from-spectrogram-pictures.md: how to aim at a real sound from a published picture of its spectrogram.
 - docs/backlogs/: dependency-ordered implementation backlogs (execute via `/implement`).
 - docs/build-plan.md: one-line progress ledger across sessions.
 - docs/templates/: PRD and sequential-backlog doc contracts (mirror of canon templates).
